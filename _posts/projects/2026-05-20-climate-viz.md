@@ -23,6 +23,9 @@ videos:
   - video:
     type: youtube
     id: "tb_NHMeit-k"
+  - video:
+    type: youtube
+    id: "ZAVKVXr3Gps"
 
 images:
   - image:
